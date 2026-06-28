@@ -1,0 +1,57 @@
+Tuning Trial & Error
+
+Kapasitor : 6800uf
+Beban : 100 ohm
+Sine Wave Amplitude : 1
+Stop Time : 1
+
+Tuning 1 
+Kp : 1 
+Ki : 0
+Hasil : 47,73 V
+
+Tuning 2 
+Kp : 1
+Ki : 1
+Hasil : 48,03 V 
+
+Tuning 3 
+Kp : 1.1
+Ki : 1
+Hasil : 38,03 V
+
+Tuning 4 
+Kp : 1.5
+Ki : 1
+Hasil : 48,34 V
+
+Tuning 5 
+Kp : 1.5
+Ki : 2
+Hasil : 38,11 V
+
+Tuning 6 
+Kp : 1
+Ki : 2
+Hasil : 47,09 V
+
+Tuning 7 
+Kp : 1
+Ki : 3
+Hasil : 39,97 V
+
+Tuning 8 
+Kp : 2 
+Ki : 3
+Hasil : 48,18 V 
+
+Tuning 9 
+Kp : 2
+Ki : 2
+Hasil : 45,19 V
+
+Tuning 10 - Utama
+Kp : 2
+Ki : 1
+Hasil : 48,01 V 
+
